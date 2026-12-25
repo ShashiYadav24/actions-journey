@@ -1,5 +1,8 @@
 name: region
-on: push
+
+on:
+  push:
+
 jobs:
   deploy-info:
     runs-on: ubuntu-latest
